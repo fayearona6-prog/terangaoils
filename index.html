@@ -9,7 +9,10 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Teranga Oils · Huile nourrissante pour cheveux">
 <meta property="og:description" content="5 huiles précieuses pour des cheveux forts et brillants. 14 500 FCFA, paiement à la livraison.">
-<meta property="og:image" content="partage.jpg">
+<meta property="og:image" content="https://fayearona6-prog.github.io/terangaoils/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://fayearona6-prog.github.io/terangaoils/">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,6 +33,20 @@ img{max-width:100%;display:block}
 .ghost{background:transparent;color:var(--gold);border:1.5px solid var(--gold)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<!-- Meta Pixel -->
+<script>
+var PIXEL_ID = "986876747635098";
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', PIXEL_ID);
+fbq('track', 'PageView');
+fbq('track', 'ViewContent', {content_name: 'Teranga Oils 60 ml', content_type: 'product', value: 14500, currency: 'XOF'});
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=986876747635098&ev=PageView&noscript=1"></noscript>
+<!-- Fin Meta Pixel -->
 </head>
 <body>
 
@@ -278,6 +295,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 22px}
     const bar = $("bar"), io = new IntersectionObserver(es => { es.forEach(x => bar.classList.toggle("off", x.isIntersecting)); }, {threshold: 0.15});
     io.observe($("commande"));
   } catch (_) {}
+  ["bar","ftel"].forEach(id => { const a = $(id); if (a) a.addEventListener("click", () => { try { fbq('track', 'Contact'); } catch (_) {} }); });
   $("f").addEventListener("submit", e => {
     e.preventDefault();
     const nom = $("nom").value.trim(), tel = $("tel").value.trim(), adr = $("adr").value.trim();
@@ -296,6 +314,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 22px}
     const m = $("msg").value.trim();
     if (m) lignes.push("• Précision : " + m);
     const url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(lignes.join("\n"));
+    try { fbq('track', 'InitiateCheckout', {value: n * PRIX, currency: 'XOF', num_items: n}); fbq('track', 'Lead', {value: n * PRIX, currency: 'XOF'}); } catch (_) {}
     $("walink").href = url;
     $("done").style.display = "block";
     try { window.open(url, "_blank"); } catch (_) {}
