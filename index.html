@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Teranga Oils boutique</title>
-<meta name="description" content="Teranga Oils, huile nourrissante pour cheveux 60 ml aux 5 ingrédients (ricin, argan, graine de courge, amla, romarin). 14 500 FCFA, commande sur WhatsApp, paiement à la livraison à Dakar.">
+<meta name="description" content="Teranga Oils, huile nourrissante pour cheveux 60 ml aux 5 ingrédients (ricin, argan, graine de courge, amla, romarin). Promo de décembre à 10 000 FCFA au lieu de 14 500 FCFA, commande sur WhatsApp, paiement à la livraison à Dakar.">
 <meta name="theme-color" content="#1f2226">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Teranga Oils · Huile nourrissante pour cheveux">
-<meta property="og:description" content="5 huiles précieuses pour des cheveux forts et brillants. 14 500 FCFA, paiement à la livraison.">
+<meta property="og:description" content="5 huiles précieuses pour des cheveux forts et brillants. Promo de décembre : 10 000 FCFA au lieu de 14 500 FCFA, paiement à la livraison.">
 <meta property="og:image" content="https://fayearona6-prog.github.io/terangaoils/partage.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -43,7 +43,7 @@ t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', PIXEL_ID);
 fbq('track', 'PageView');
-fbq('track', 'ViewContent', {content_name: 'Teranga Oils 60 ml', content_type: 'product', value: 14500, currency: 'XOF'});
+fbq('track', 'ViewContent', {content_name: 'Teranga Oils 60 ml', content_type: 'product', value: 10000, currency: 'XOF'});
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=986876747635098&ev=PageView&noscript=1"></noscript>
 <!-- Fin Meta Pixel -->
@@ -75,6 +75,8 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;margin:22px 0 26px}
 .price b{font:700 clamp(36px,4.5vw,48px) "Cormorant Garamond",serif;color:var(--gold)}
 .price span{color:#cfc4b2}
+.price s{color:#a89c8a;font-size:20px}
+.promo{display:inline-block;margin:6px 0 0;padding:6px 14px;border-radius:999px;background:#b3261e;color:#fff;font-weight:600;font-size:15px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;padding:0;list-style:none;color:#cfc4b2;font-size:15px}
 .trust li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-right:9px;vertical-align:middle}
@@ -87,7 +89,8 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
     <p class="tag">Rooted in care · huile nourrissante 60 ml</p>
     <h1>Cinq huiles précieuses pour des cheveux forts et brillants</h1>
     <p class="lead">Ricin, argan, graine de courge, amla et romarin réunis dans un seul flacon. Quelques gouttes massées sur le cuir chevelu et les longueurs, et vos cheveux retrouvent souplesse et éclat.</p>
-    <div class="price"><b>14 500 FCFA</b><span>le flacon de 60 ml</span></div>
+    <p class="promo">Promo de décembre</p>
+    <div class="price"><b>10 000 FCFA</b><s>14 500 FCFA</s><span>le flacon de 60 ml</span></div>
     <div class="cta"><a class="btn" href="#commande">Commander maintenant</a><a class="btn ghost" href="#ingredients">Voir les ingrédients</a></div>
     <ul class="trust"><li>Paiement à la livraison</li><li>Commande par WhatsApp</li><li>Non testé sur les animaux</li></ul>
   </div>
@@ -180,7 +183,7 @@ textarea{min-height:80px;resize:vertical}
       <div class="qty"><button type="button" id="minus" aria-label="Retirer un flacon">−</button><input id="q" name="q" type="number" min="1" max="20" value="1" inputmode="numeric"><button type="button" id="plus" aria-label="Ajouter un flacon">+</button></div>
     </label>
     <label for="msg">Précision (facultatif)<textarea id="msg" name="msg" placeholder="Créneau de livraison, question…"></textarea></label>
-    <div class="total"><span>Total produits</span><b id="tot">14 500 FCFA</b></div>
+    <div class="total"><span>Total produits</span><b id="tot">10 000 FCFA</b></div>
     <p class="err" id="err" role="alert"></p>
     <button class="btn wa" type="submit"><img src="whatsapp.png" alt="" width="28" height="28">Commander sur WhatsApp</button>
     <div id="done">Si WhatsApp ne s'est pas ouvert, utilisez ce lien : <a id="walink" href="#" target="_blank" rel="noopener">ouvrir WhatsApp</a></div>
@@ -266,7 +269,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 22px}
  .bar .wa{background:var(--gold);color:var(--char);border:0}
 }
 </style>
-<a class="bar" id="bar" href="https://wa.me/221771906476?text=Bonjour%2C%20je%20souhaite%20commander%20Teranga%20Oils%20(huile%20nourrissante%2060%20ml%2C%2014%20500%20FCFA)." target="_blank" rel="noopener" style="text-decoration:none"><span class="pr">Teranga Oils<b>14 500 FCFA</b></span><span class="btn wa"><img src="whatsapp.png" alt="" width="26" height="26">Commander</span></a>
+<a class="bar" id="bar" href="https://wa.me/221771906476?text=Bonjour%2C%20je%20souhaite%20commander%20Teranga%20Oils%20(huile%20nourrissante%2060%20ml%2C%20promo%20de%20d%C3%A9cembre%2010%20000%20FCFA)." target="_blank" rel="noopener" style="text-decoration:none"><span class="pr">Promo décembre<b>10 000 FCFA</b></span><span class="btn wa"><img src="whatsapp.png" alt="" width="26" height="26">Commander</span></a>
 <script>
 {
   const ING = [
@@ -279,7 +282,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 22px}
   document.getElementById("ings").innerHTML = ING.map(([n, l, d]) => `<li><b>${n}</b><i>${l}</i><span>${d}</span></li>`).join("");
 
   const WA = "221771906476";
-  const PRIX = 14500;
+  const PRIX = 10000;
   const $ = id => document.getElementById(id);
   const fmt = n => n.toLocaleString("fr-FR").replace(/\u202f|\u00a0/g, " ") + " FCFA";
   const q = $("q");
@@ -305,7 +308,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 22px}
     const lignes = [
       "Bonjour, je souhaite commander Teranga Oils (huile nourrissante 60 ml) :",
       "• Quantité : " + n + " flacon" + (n > 1 ? "s" : ""),
-      "• Total produits : " + fmt(n * PRIX),
+      "• Total produits : " + fmt(n * PRIX) + " (promo de décembre)",
       "• Nom : " + nom,
       "• Téléphone : " + tel,
       "• Adresse : " + adr + ", " + $("ville").value,
